@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { figtree } from "./_components/brand";
 import { SiteFooter } from "./_components/site-footer";
 import { SiteHeader } from "./_components/site-header";
-import { ORGANIZATION, SITE_NAME, SITE_URL, jsonLd } from "./_components/site";
+import { ORGANIZATION, SITE_NAME, SITE_OG_IMAGE, SITE_URL, jsonLd } from "./_components/site";
 import "./globals.css";
 
 const description =
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     "Philippines",
   ],
   formatDetection: { email: false, address: false, telephone: false },
-  openGraph: { type: "website", siteName: SITE_NAME, locale: "en_PH", description },
-  twitter: { card: "summary_large_image", description },
+  openGraph: { type: "website", siteName: SITE_NAME, locale: "en_PH", description, images: [SITE_OG_IMAGE] },
+  twitter: { card: "summary_large_image", description, images: [SITE_OG_IMAGE] },
 };
 
 export const viewport: Viewport = { themeColor: "#F9FBFA" };

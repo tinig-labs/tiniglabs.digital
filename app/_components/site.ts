@@ -15,8 +15,8 @@ export const GITHUB_URL = "https://github.com/tinig-labs";
 /**
  * Per-page metadata with a self-canonical and matching Open Graph and Twitter tags.
  * Child metadata replaces openGraph/twitter wholesale, so every page goes through this.
- * The og:image defaults to the site card (app/opengraph-image.tsx). A page with its own
- * opengraph-image.tsx passes `image`, since config images override file-based ones.
+ * The og:image defaults to the site card (app/og.png/route.tsx). A post with its own card
+ * (og.png/route.tsx in its folder) passes `image`.
  */
 export function pageMetadata({
   title,
@@ -54,9 +54,9 @@ export function pageMetadata({
   };
 }
 
-// The static export writes this without an extension; staticwebapp.config.json sets its type
-const SITE_OG_IMAGE = {
-  url: "/opengraph-image",
+// The site card, from app/og.png/route.tsx
+export const SITE_OG_IMAGE = {
+  url: "/og.png",
   width: 1200,
   height: 630,
   alt: "tinig labs: an independent lab for open Filipino AI",

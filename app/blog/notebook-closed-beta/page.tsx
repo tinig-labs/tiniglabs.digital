@@ -19,7 +19,7 @@ export const metadata: Metadata = pageMetadata({
   path: url,
   type: "article",
   publishedTime: post.date,
-  image: { url: `${url}opengraph-image`, width: 1200, height: 630, alt: post.title },
+  image: { url: `${url}og.png`, width: 1200, height: 630, alt: post.title },
 });
 
 const POST_JSON_LD = {
@@ -31,7 +31,7 @@ const POST_JSON_LD = {
   inLanguage: "en-PH",
   url: `${SITE_URL}${url}`,
   mainEntityOfPage: `${SITE_URL}${url}`,
-  image: `${SITE_URL}${url}opengraph-image`,
+  image: `${SITE_URL}${url}og.png`,
   author: { "@id": ORGANIZATION["@id"] },
   publisher: { "@id": ORGANIZATION["@id"] },
   isPartOf: { "@type": "Blog", name: "talâ", url: `${SITE_URL}/blog/` },
