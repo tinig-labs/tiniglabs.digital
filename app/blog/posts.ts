@@ -6,6 +6,13 @@ export type Post = { slug: string; title: string; date: string; summary: string;
 
 export const POSTS: Post[] = [
   {
+    slug: "notebook-open-beta",
+    title: "The notebook for SLPs is now in open beta",
+    date: "2026-12-12",
+    summary: "Any practising speech-language pathologist can now sign up for the notebook, free while in beta. No invite or approval needed.",
+    product: "notebook",
+  },
+  {
     slug: "zero-shot-torgo",
     title: "Zero-shot TORGO by tinig labs",
     date: "2026-11-27",

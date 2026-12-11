@@ -27,7 +27,7 @@ const POST_JSON_LD = {
   headline: post.title,
   description: post.summary,
   datePublished: post.date,
-  dateModified: post.date,
+  dateModified: "2026-12-11",
   inLanguage: "en-PH",
   url: `${SITE_URL}${url}`,
   mainEntityOfPage: `${SITE_URL}${url}`,
@@ -106,9 +106,10 @@ const SECTIONS: PostSection[] = [
     title: "How to take part",
     body: (
       <P>
-        Update, 11 December 2026: the beta is now open, so you no longer need to be approved.
-        Any practising SLP can <a href={JOIN_URL} className={link}>sign up</a> on the
-        notebook&apos;s home page. It&apos;s free while in beta.
+        Update, 11 December 2026: the beta is{" "}
+        <a href="/blog/notebook-open-beta/" className={link}>now open</a>, so you no longer need
+        to be approved. Any practising SLP can <a href={JOIN_URL} className={link}>sign up</a> on
+        the notebook&apos;s home page. It&apos;s free while in beta.
       </P>
     ),
   },
