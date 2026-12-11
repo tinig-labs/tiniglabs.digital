@@ -41,7 +41,8 @@ const POST_JSON_LD = {
     description: "A 90-second tour of the recording notebook for speech-language pathologists.",
     thumbnailUrl: `${SITE_URL}${POSTER}`,
     contentUrl: `${SITE_URL}${VIDEO}`,
-    uploadDate: post.date,
+    // Google wants a full ISO 8601 datetime with a timezone here, not a bare date
+    uploadDate: `${post.date}T00:00:00+08:00`,
     duration: "PT1M27S",
   },
 };
