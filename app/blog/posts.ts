@@ -1,5 +1,5 @@
 // Every published post, newest first. The blog index and the sitemap read this list.
-// Each post with its own opengraph-image.tsx needs a Content-Type route in public/staticwebapp.config.json.
+// Each post's social card is og.png/route.tsx in its folder; give it a Cache-Control route in public/staticwebapp.config.json.
 // `product` names the tinig labs product a post is about, so the post shows that product's mark.
 // `author` names the person who wrote a post; posts without one are credited to tinig labs.
 export type Post = { slug: string; title: string; date: string; summary: string; product?: "notebook" | "corpus"; author?: string };

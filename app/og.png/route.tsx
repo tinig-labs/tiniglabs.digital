@@ -1,13 +1,11 @@
-import { OG_SIZE, ogImage } from "./_components/og";
+import { ogImage } from "../_components/og";
 
+// A route handler, not opengraph-image.tsx, so the static export writes a file ending in .png.
+// Azure Static Web Apps takes the Content-Type from the extension and ignores header rules for it.
 // Required by output: "export" to write this file at build time
 export const dynamic = "force-static";
 
-export const alt = "tinig labs: an independent lab for open Filipino AI";
-export const size = OG_SIZE;
-export const contentType = "image/png";
-
-export default function Image() {
+export function GET() {
   return ogImage({
     eyebrow: "Speech corpus in closed beta, notebook in open beta",
     title: "An independent lab for open Filipino AI.",

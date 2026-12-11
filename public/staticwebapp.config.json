@@ -5,14 +5,14 @@
   },
   "routes": [
     { "route": "/_next/static/*", "headers": { "Cache-Control": "public, max-age=31536000, immutable" } },
-    { "route": "/opengraph-image", "headers": { "Content-Type": "image/png", "Cache-Control": "public, max-age=86400" } },
-    { "route": "/blog/speech-corpus-closed-beta/opengraph-image", "headers": { "Content-Type": "image/png", "Cache-Control": "public, max-age=86400" } },
-    { "route": "/blog/zero-shot-torgo/opengraph-image", "headers": { "Content-Type": "image/png", "Cache-Control": "public, max-age=86400" } },
-    { "route": "/blog/notebook-open-beta/opengraph-image", "headers": { "Content-Type": "image/png", "Cache-Control": "public, max-age=86400" } },
-    { "route": "/blog/notebook-closed-beta/opengraph-image", "headers": { "Content-Type": "image/png", "Cache-Control": "public, max-age=86400" } },
+    { "route": "/og.png", "headers": { "Cache-Control": "public, max-age=86400" } },
+    { "route": "/blog/speech-corpus-closed-beta/og.png", "headers": { "Cache-Control": "public, max-age=86400" } },
+    { "route": "/blog/zero-shot-torgo/og.png", "headers": { "Cache-Control": "public, max-age=86400" } },
+    { "route": "/blog/notebook-open-beta/og.png", "headers": { "Cache-Control": "public, max-age=86400" } },
+    { "route": "/blog/notebook-closed-beta/og.png", "headers": { "Cache-Control": "public, max-age=86400" } },
     { "route": "/blog/notebook-closed-beta/notebook-promo.mp4", "headers": { "Cache-Control": "public, max-age=604800" } }
   ],
-  "mimeTypes": { ".webmanifest": "application/manifest+json" },
+  "mimeTypes": { ".webmanifest": "application/manifest+json", ".mp4": "video/mp4" },
   "responseOverrides": {
     "404": { "rewrite": "/404.html" }
   },
