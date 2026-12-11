@@ -10,7 +10,7 @@ const url = `/blog/${post.slug}/`;
 // Served from public/blog/notebook-closed-beta/
 const VIDEO = `${url}notebook-promo.mp4`;
 const POSTER = `${url}notebook-promo-poster.png`;
-const REQUEST_URL = `${NOTEBOOK_URL}/#request`;
+const JOIN_URL = `${NOTEBOOK_URL}/#join`;
 
 export const metadata: Metadata = pageMetadata({
   title: { absolute: `${post.title} | talâ` },
@@ -106,8 +106,9 @@ const SECTIONS: PostSection[] = [
     title: "How to take part",
     body: (
       <P>
-        The beta is for practising SLPs. <a href={REQUEST_URL} className={link}>Request access</a>{" "}
-        on the notebook&apos;s home page, and you&apos;ll get an email once you&apos;re approved.
+        Update, 11 December 2026: the beta is now open, so you no longer need to be approved.
+        Any practising SLP can <a href={JOIN_URL} className={link}>sign up</a> on the
+        notebook&apos;s home page. It&apos;s free while in beta.
       </P>
     ),
   },
@@ -173,7 +174,7 @@ export default function NotebookBetaPost() {
         }
         media={MEDIA}
         sections={SECTIONS}
-        cta={{ product: "notebook", home: NOTEBOOK_URL, href: REQUEST_URL, label: "Request access" }}
+        cta={{ product: "notebook", home: NOTEBOOK_URL, href: JOIN_URL, label: "Join the beta" }}
       />
     </main>
   );
