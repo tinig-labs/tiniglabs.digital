@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Brand, LogoMark, type Product, ProductLockup, ProductMark } from "./_components/brand";
 import { SaidMeant } from "./_components/said-meant";
 import { CORPUS_URL, NOTEBOOK_URL, SITE_NAME, pageMetadata } from "./_components/site";
@@ -40,7 +39,7 @@ const ROADMAP: Step[] = [
   { title: "Groundwork", body: "Consent and recording protocol.", state: "done" },
   { title: "Pilot dataset", body: "Tagalog syllables and words, recording in closed beta.", state: "now", href: CORPUS_URL },
   { title: "Baseline model", body: "Open weights and a public benchmark." },
-  { title: "Tools", body: "Notebook for SLPs in closed beta. Practice app and developer API next." },
+  { title: "Tools", body: "Notebook for SLPs in open beta. Practice app and developer API next." },
 ];
 
 
@@ -73,7 +72,7 @@ export default function Home() {
             We release models, datasets, and tools anyone can use. First up: speech that
             today&apos;s AI gets wrong.
           </p>
-          <ul aria-label="In closed beta" className="mt-8 flex flex-wrap gap-2 sm:mt-10">
+          <ul aria-label="In beta" className="mt-8 flex flex-wrap gap-2 sm:mt-10">
             <li>
               <a href={CORPUS_URL} className={pill}>
                 <ProductMark product="corpus" />
@@ -81,10 +80,10 @@ export default function Home() {
               </a>
             </li>
             <li>
-              <Link href="/blog/notebook-closed-beta" className={pill}>
+              <a href={NOTEBOOK_URL} className={pill}>
                 <ProductMark product="notebook" />
-                Notebook for SLPs in closed beta
-              </Link>
+                Notebook for SLPs in open beta
+              </a>
             </li>
           </ul>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
